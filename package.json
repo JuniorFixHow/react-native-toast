@@ -1,12 +1,8 @@
 {
   "name": "@juniorfixhow/react-native-toast",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Toast everything easily in react native",
-  "keywords": [
-    "Toast",
-    "Toaster",
-    "React-Native"
-  ],
+  "keywords": ["Toast", "Toaster", "React-Native"],
   "homepage": "https://github.com/JuniorFixHow/react-native-toast#readme",
   "bugs": {
     "url": "https://github.com/JuniorFixHow/react-native-toast/issues"
@@ -17,16 +13,19 @@
   },
   "license": "MIT",
   "author": "JuniorFixHow",
-  "type": "commonjs",
+  "type": "module",
   "main": "dist/index.js",
   "types": "dist/index.d.ts",
-  "files": [
-    "dist"
-  ],
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    }
+  },
+  "files": ["dist"],
   "scripts": {
     "build": "tsc",
-    "prepublishOnly": "npm run build",
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "prepublishOnly": "npm run build"
   },
   "peerDependencies": {
     "react": ">=18.0.0",

@@ -133,11 +133,6 @@ Toast.showToast({
 
 ---
 
-## 🖼 Demo
-
-_(Add a GIF or screenshot here to showcase the toast in action)_
-
----
 
 ## 🛠 Development
 
